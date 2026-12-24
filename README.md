@@ -1,16 +1,14 @@
-## Hi there 👋
+## Halo, saya Cahya Heryana
 
-<!--
-**cahyaheryana27/cahyaheryana27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa **D3 Elektronika Industri**, Jurusan Teknik Elektro, **Politeknik Negeri Jakarta** (Angkatan 2025).
 
-Here are some ideas to get you started:
+### Tautan
+- **Website Portofolio:** [Portofolio Cahya Heryana](https://portofolio-cahyaheryana.netlify.app/)
+- **Instagram:** [@cahyaheryana_](https://www.instagram.com/cahyaheryana_)
+- **Email:** cahyaheryana00@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Fokus & Pengalaman
+- Simulasi & pemrograman PLC (`.smbp` / EcoStruxure Machine Expert – Basic)
+- Praktikum Elektronika Daya & Antar Muka Komputer
+- Pengembangan web CRUD (Laravel & Bootstrap)
+- Panitia **Media Partner — E-TIME 2026** (HME PNJ)
