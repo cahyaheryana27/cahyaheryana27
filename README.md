@@ -9,7 +9,19 @@ Mahasiswa **D3 Elektronika Industri**, Jurusan Teknik Elektro, **Politeknik Nege
 - **Email:** cahyaheryana00@gmail.com
 
 ### Fokus & Pengalaman
-- Simulasi & pemrograman PLC (`.smbp` / EcoStruxure Machine Expert – Basic)
-- Praktikum Elektronika Daya & Antar Muka Komputer
-- Pengembangan web CRUD (Laravel & Bootstrap)
+
+#### Elektronika, Otomasi & Sistem Kendali
+- Simulasi & pemrograman PLC (`.smbp` / EcoStruxure Machine Expert – Basic, Ladder Logic)
+- Rangkaian DAC R-2R 6-bit menggunakan Arduino Mega
+- Pengujian sinyal PWM dan osiloskop
+- Monitoring HMI dengan Arduino Mega dan Python Tkinter (komunikasi serial)
+- Simulasi Buck Converter dan pengisian baterai (Proteus / Multisim)
+- Praktikum Elektronika Daya
+
+#### Pengembangan Web & Antarmuka
+- Aplikasi web CRUD berbasis Laravel & Bootstrap (mata kuliah Antar Muka Komputer)
+- Pembuatan dan publikasi website Warung Mamah Dedy (InfinityFree & Google Search Console)
+- Wireframing (Balsamiq Cloud) & integrasi WhatsApp gateway (Fonnte API)
+
+#### Organisasi & Kepanitiaan
 - Panitia **Media Partner — E-TIME 2026** (HME PNJ)
