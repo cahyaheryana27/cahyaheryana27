@@ -1,18 +1,16 @@
 <div align="center">
 
-![Header Cahya Heryana](https://capsule-render.vercel.app/api?type=waving&color=0:0f4c81,50:0284c7,100:22d3ee&height=210&section=header&text=Halo,%20Saya%20Cahya%20Heryana&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=D3%20Elektronika%20Industri%20%7C%20Politeknik%20Negeri%20Jakarta&descSize=18&descAlignY=60)
+[![Header Cahya Heryana](banner-header-ungu.jpg)](https://portofolio-cahyaheryana.netlify.app/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Inter&weight=500&size=20&duration=3500&pause=1000&color=06B6D4&center=true&vCenter=true&width=640&height=45&lines=Otomasi+Industri+%26+Pemrograman+PLC;Arduino+Mega+%7C+HMI+Python+%7C+Elektronika+Daya;Pengembangan+Web+Laravel+%26+Bootstrap)](https://portofolio-cahyaheryana.netlify.app/)
-
-[![Portofolio](https://img.shields.io/badge/Website-Portofolio_Cahya_Heryana-0891B2?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/)
-[![Proyek](https://img.shields.io/badge/Halaman-Proyek_%26_Praktikum-0284C7?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/proyek/)
+[![Portofolio](https://img.shields.io/badge/Website-Portofolio_Cahya_Heryana-7C3AED?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/)
+[![Proyek](https://img.shields.io/badge/Halaman-Proyek_%26_Praktikum-4F46E5?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/proyek/)
 [![Instagram](https://img.shields.io/badge/Instagram-@cahyaheryana__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cahyaheryana_)
 [![Email](https://img.shields.io/badge/Email-cahyaheryana00%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cahyaheryana00@gmail.com)
 
 </div>
 
 > [!NOTE]
-> Mahasiswa **D3 Elektronika Industri**, Jurusan Teknik Elektro, **Politeknik Negeri Jakarta** (Angkatan 2025). Tertarik pada otomasi industri, sistem kendali berbasis mikrokontroler, elektronika daya, serta pengembangan web.
+> Mahasiswa **D3 Elektronika Industri**, Jurusan Teknik Elektro, **Politeknik Negeri Jakarta** (Angkatan 2025). Berfokus pada otomasi industri, sistem kendali berbasis mikrokontroler, elektronika daya, serta pengembangan web.
 
 ---
 
@@ -63,4 +61,8 @@
 
 <br>
 
-![Footer Cahya Heryana](https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0284c7,100:0f4c81&height=110&section=footer)
+<div align="center">
+
+[![portofolio-cahyaheryana.netlify.app](banner-footer-ungu.jpg)](https://portofolio-cahyaheryana.netlify.app/)
+
+</div>
