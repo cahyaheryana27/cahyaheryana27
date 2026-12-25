@@ -3,7 +3,8 @@
 Mahasiswa **D3 Elektronika Industri**, Jurusan Teknik Elektro, **Politeknik Negeri Jakarta** (Angkatan 2025).
 
 ### Tautan
-- **Website Portofolio:** [Portofolio Cahya Heryana](https://portofolio-cahyaheryana.netlify.app/proyek/)
+- **Website Portofolio:** [Portofolio Cahya Heryana](https://portofolio-cahyaheryana.netlify.app/)
+- **Proyek & Praktikum:** [Lihat Proyek & Praktikum](https://portofolio-cahyaheryana.netlify.app/proyek/)
 - **Instagram:** [@cahyaheryana_](https://www.instagram.com/cahyaheryana_)
 - **Email:** cahyaheryana00@gmail.com
 
