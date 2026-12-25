@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Header Cahya Heryana](banner-header-ungu.jpg)](https://portofolio-cahyaheryana.netlify.app/)
+[![Header Cahya Heryana](Gemini_Generated_Image_685dabbb35df3235.jpeg)](https://portofolio-cahyaheryana.netlify.app/)
 
 [![Portofolio](https://img.shields.io/badge/Website-Portofolio_Cahya_Heryana-7C3AED?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/)
 [![Proyek](https://img.shields.io/badge/Halaman-Proyek_%26_Praktikum-4F46E5?style=for-the-badge)](https://portofolio-cahyaheryana.netlify.app/proyek/)
@@ -63,6 +63,6 @@
 
 <div align="center">
 
-[![portofolio-cahyaheryana.netlify.app](banner-footer-ungu.jpg)](https://portofolio-cahyaheryana.netlify.app/)
+[![portofolio-cahyaheryana.netlify.app](Gemini_Generated_Image_685dabbb35df3235%20%281%29.jpeg)](https://portofolio-cahyaheryana.netlify.app/)
 
 </div>
